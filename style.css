@@ -1,0 +1,116 @@
+:root {
+  --call-bg: #103E23;
+  --messages-bg: #0F3954;
+  --camera-bg: #4E1F62;
+  --apps-bg: #482D00;
+  --home-btn-fg: #fff;
+  
+  --urgent-bg: #700B00;
+  --urgent-fg: #fff;
+  
+  --call-border-color: #406E53;
+  --messages-border-color: #3F6984;
+  --camera-border-color: #7E4F92;
+  --apps-border-color: #785D30;
+  --urgent-border-color: #A03B30;
+  
+  --main-bg: #2C3E50;
+  --main-fg: #fff;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo';
+}
+ul { list-style: none; }
+
+body {
+  background-color: var(--main-bg);
+  color: var(--main-fg);
+}
+
+.icon {
+  width: 38px;
+  height: 38px;
+  fill: none;
+  color: currentColor;  /* Uses text color */
+  stroke: none;
+}
+
+.btn {
+  border: 0;
+  border-radius: 18px;
+} 
+
+header ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 10px;
+}
+
+#home-btn-section {
+  display: grid;
+  grid-template-columns: 95%;
+  grid-gap: 15px;
+  justify-content: center;
+}
+
+.header-btn {
+  background-color: #000;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 8px;
+  font-size: 18px;
+}
+
+section#hero {
+  text-align: center;
+  padding-bottom: 18px;
+  font-weight: bold;
+}
+
+#time {
+  font-size: 42px;
+}
+
+#date {
+  font-size: 23px;
+}
+
+.home-btn {
+  color: var(--home-btn-fg);
+  width: 100%;
+  min-height: 80px;
+  font-size: 38px;
+  border-width: 2px;
+  border-style: solid;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+}
+
+#home-call-btn {
+  background-color: var(--call-bg);
+  border-color: var(--call-border-color);
+}
+#home-messages-btn {
+  background-color: var(--messages-bg);
+  border-color: var(--messages-border-color);
+}
+#home-camera-btn {
+  background-color: var(--camera-bg);
+  border-color: var(--camera-border-color);
+}
+#home-apps-btn {
+  background-color: var(--apps-bg);
+  border-color: var(--apps-border-color);
+}
+#home-urgent-btn {
+  background-color: var(--urgent-bg);
+  color: var(--urgent-fg);
+  border-color: var(--urgent-border-color);
+}
